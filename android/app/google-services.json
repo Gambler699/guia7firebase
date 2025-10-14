@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "327275233987",
+    "project_id": "guia07-firebase",
+    "storage_bucket": "guia07-firebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:327275233987:android:4c9d07d06c86e8731e1876",
+        "android_client_info": {
+          "package_name": "com.example.guia07_firestore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAj4bmSzcw80M7RlbBRUPSq7wOtg-4ik9Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
